@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.DS_Store
+*.bsub.ass
+.*bsub_cache.json
+.*bsub_status.json

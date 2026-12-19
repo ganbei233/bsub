@@ -67,3 +67,13 @@ cp mpv/bsub_panel.conf ~/.config/mpv/script-opts/
 ```
 
 > If `bsub` is installed inside a conda/virtualenv that is not on mpv's `PATH`, set `bsub_bin=/full/path/to/bsub` in `~/.config/mpv/script-opts/bsub_panel.conf`.
+
+### Optional 译 button on the bottom bar
+
+With mpv's built-in on-screen controller (OSC) and the default `bottombar` layout, click **译** above the fullscreen button to open the same panel as **Ctrl+b**. Opening the panel does not start translation.
+
+1. Open the `script-opts` folder containing `bsub_panel.conf`. The usual location is `%APPDATA%\mpv\script-opts` on Windows or `~/.config/mpv/script-opts` on macOS and Linux.
+2. Copy [mpv/osc.conf](mpv/osc.conf) into that folder. If you already have an `osc.conf`, append the two `custom_button_` lines instead of replacing the file. If button 1 is taken, use the next consecutive number in both lines.
+3. Restart mpv and move the pointer to the bottom of the video.
+
+This button requires [OSC custom button support](https://mpv.io/manual/master/#custom-buttons). **Ctrl+b** also works with older OSC versions and third-party controllers.
